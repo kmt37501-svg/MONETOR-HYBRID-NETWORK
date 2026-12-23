@@ -1,0 +1,10 @@
+{
+  "version": 1,
+  "node_id": "worker-hot30",
+  "name": "Infinix Hot 30 Worker",
+  "status": "online",
+  "public_url": "https://holds-abstracts-onion-market.trycloudflare.com",
+  "port": 8787,
+  "health_path": "/v1/health",
+  "updated_at": 1798063715
+}
